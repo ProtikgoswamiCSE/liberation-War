@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Liberation War Archive — Bangladesh 1971</title>
+    <meta
+      name="description"
+      content="A public online archive preserving documents, interviews, and photographs related to the Liberation War of Bangladesh (1971). Explore curated materials and contribute your own."
+    />
+    <meta
+      name="keywords"
+      content="Liberation War, Bangladesh 1971, Mukti Bahini, archive, documents, interviews, photographs, history"
+    />
+    <link rel="canonical" href="./" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Liberation War Archive — Bangladesh 1971" />
+    <meta
+      property="og:description"
+      content="Explore curated documents, interviews, and photographs preserving the history and memories of the Liberation War of Bangladesh."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="./" />
+
+    <!-- Favicon (inline SVG, no external asset required) -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b3d2e'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23d72638'/%3E%3C/svg%3E"
+    />
+
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+
+    <!-- Structured data (Organization + WebSite) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Liberation War Archive",
+        "url": "./",
+        "description": "An online archive preserving documents, interviews, and photographs related to the Liberation War of Bangladesh (1971).",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Liberation War Archive",
+          "email": "admin@liberationwararchive.example"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="color-bar"></div>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <div class="brand" aria-label="Liberation War Archive">
+          <div class="brand-text">
+            <div class="brand-title">Liberation War Archive</div>
+            <div class="brand-subtitle">Bangladesh 1971 — Documents • Interviews • Photographs</div>
+          </div>
+        </div>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span aria-hidden="true" class="nav-toggle-bars"></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a class="nav-link is-active" href="index.html">Home</a>
+          <a class="nav-link" href="documents.html">Documents</a>
+          <a class="nav-link" href="interviews.html">Interviews</a>
+          <a class="nav-link" href="photographs.html">Photographs</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="site-main" role="main">
+      <!-- HOME -->
+      <section id="home" class="section" aria-labelledby="home-title">
+        <div class="container">
+          <div class="hero-layout">
+            <div class="hero-text">
+              <header class="section-header">
+                <h1 id="home-title">Liberation War Archive</h1>
+                <p class="lead">
+                  A simple, lightweight online archive to preserve documents, interviews, and photographs from the
+                  Liberation War of Bangladesh.
+                </p>
+                <p class="muted small">Prototype: runs fully in the browser (no backend).</p>
+              </header>
+              <div class="simple-actions">
+                <a class="button button-primary" href="documents.html">Documents</a>
+                <a class="button button-primary" href="interviews.html">Interviews</a>
+                <a class="button button-primary" href="photographs.html">Photographs</a>
+                <a class="button button-secondary" href="contact.html">Contact</a>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <img src="./assets/Pick.jpg" alt="Liberation War Archive" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <p class="small muted">
+          © <span id="year"></span> Liberation War Archive. Built with HTML, CSS, and JavaScript.
+        </p>
+        <p class="small muted">
+          Sources and rights: Always verify provenance and obtain permission for copyrighted materials before publishing.
+        </p>
+      </div>
+    </footer>
+
+    <script defer src="./assets/js/app.js"></script>
+  </body>
+</html>

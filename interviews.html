@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Interviews — Liberation War Archive</title>
+    <meta
+      name="description"
+      content="Recorded testimonies and conversations with individuals who played significant roles in or were affected by the Liberation War of Bangladesh (1971)."
+    />
+    <link rel="canonical" href="./interviews.html" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b3d2e'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23d72638'/%3E%3C/svg%3E"
+    />
+
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="color-bar"></div>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <div class="brand" aria-label="Liberation War Archive">
+          <div class="brand-text">
+            <div class="brand-title">Liberation War Archive</div>
+            <div class="brand-subtitle">Bangladesh 1971 — Documents • Interviews • Photographs</div>
+          </div>
+        </div>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span aria-hidden="true" class="nav-toggle-bars"></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="documents.html">Documents</a>
+          <a class="nav-link is-active" href="interviews.html">Interviews</a>
+          <a class="nav-link" href="photographs.html">Photographs</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="site-main" role="main">
+      <!-- INTERVIEWS -->
+      <section id="interviews" class="section alt" aria-labelledby="interviews-title">
+        <div class="container">
+          <header class="section-header">
+            <h1 id="interviews-title">Interviews</h1>
+            <p class="muted">
+              Recorded testimonies and conversations with individuals who played significant roles in or were affected
+              by the Liberation War. Listen or watch directly on the website.
+            </p>
+          </header>
+
+          <div class="tools">
+            <label class="field">
+              <span class="field-label">Search</span>
+              <input id="interviewSearch" type="search" placeholder="Search by name, role, topic…" autocomplete="off" />
+            </label>
+            <label class="field">
+              <span class="field-label">Format</span>
+              <select id="interviewFormat">
+                <option value="all">All</option>
+                <option value="audio">Audio</option>
+                <option value="video">Video</option>
+              </select>
+            </label>
+            <div class="tools-actions">
+              <button class="button button-ghost" type="button" id="interviewReset">Reset</button>
+            </div>
+          </div>
+
+          <div class="grid" id="interviewsGrid" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <p class="small muted">
+          © <span id="year"></span> Liberation War Archive. Built with HTML, CSS, and JavaScript.
+        </p>
+        <p class="small muted">
+          Sources and rights: Always verify provenance and obtain permission for copyrighted materials before publishing.
+        </p>
+      </div>
+    </footer>
+
+    <script defer src="./assets/js/app.js"></script>
+  </body>
+</html>
+
